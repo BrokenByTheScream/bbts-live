@@ -621,7 +621,7 @@
     "dow": "SUN",
     "city": "TOKYO",
     "venue": "Spotify O-WEST",
-    "title": "アイドル甲子園 in Spotify O-WEST",
+    "title": "アイドル甲子園 in Spotify O-WEST -DAY2-",
     "type": "FESTIVAL",
     "detail": "OPEN 8:35 / START 9:00",
     "status": "ON SALE",
@@ -638,6 +638,8 @@
     },
     "ticketNote": "12/4 21:00〜 先行販売スタート‼️\n※先着販売・クレジットカード決済のみ",
     "specialShow": false,
+    "specialDisplay": "single",
+    "specialTitle": "アイドル甲子園 in Spotify O-WEST",
     "flyer": "assets/flyers/2027-01-03-tokyo-in-spotify-o-west.jpg",
     "publishMode": "now"
   },
