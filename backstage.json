@@ -1,17 +1,5 @@
 [
   {
-    "date": "2027-01-03",
-    "area": "TOKYO",
-    "daypart": "TBD",
-    "state": "tentative"
-  },
-  {
-    "date": "2027-01-04",
-    "area": "TOKYO",
-    "daypart": "TBD",
-    "state": "tentative"
-  },
-  {
     "date": "2027-01-30",
     "area": "OSAKA",
     "daypart": "NIGHT",
