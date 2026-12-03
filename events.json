@@ -616,6 +616,58 @@
     "flyer": "assets/flyers/2026-12-27-tokyo-icontinew-antiknock-pre-sonic-impact-new-ins.jpg"
   },
   {
+    "date": "2027-01-03",
+    "display": "01.03",
+    "dow": "SUN",
+    "city": "TOKYO",
+    "venue": "Spotify O-WEST",
+    "title": "アイドル甲子園 in Spotify O-WEST",
+    "type": "FESTIVAL",
+    "detail": "OPEN 8:35 / START 9:00",
+    "status": "ON SALE",
+    "country": "JAPAN",
+    "tickets": {
+      "general": [
+        {
+          "label": "GENERAL TICKET",
+          "url": "https://user.my-th.jp/tickets/event/WEST-0103"
+        }
+      ],
+      "fc": [],
+      "vip": []
+    },
+    "ticketNote": "12/4 21:00〜 先行販売スタート‼️\n※先着販売・クレジットカード決済のみ",
+    "specialShow": false,
+    "flyer": "assets/flyers/2027-01-03-tokyo-in-spotify-o-west.jpg",
+    "publishMode": "now"
+  },
+  {
+    "date": "2027-01-04",
+    "display": "01.04",
+    "dow": "MON",
+    "city": "TOKYO",
+    "venue": "Spotify O-WEST",
+    "title": "アイドル甲子園 in Spotify O-WEST -DAY3-",
+    "type": "FESTIVAL",
+    "detail": "OPEN 8:45 / START 9:15",
+    "status": "ON SALE",
+    "country": "JAPAN",
+    "tickets": {
+      "general": [
+        {
+          "label": "GENERAL TICKET",
+          "url": "https://user.my-th.jp/tickets/event/WEST-0104"
+        }
+      ],
+      "fc": [],
+      "vip": []
+    },
+    "ticketNote": "12/4 21:00〜 先行販売スタート‼️\n※先着販売・クレジットカード決済のみ",
+    "specialShow": false,
+    "flyer": "assets/flyers/2027-01-04-tokyo-in-spotify-o-west-day3.jpg",
+    "publishMode": "now"
+  },
+  {
     "date": "2027-01-24",
     "display": "01.24",
     "dow": "SUN",
