@@ -700,6 +700,31 @@
     "publishMode": "now"
   },
   {
+    "date": "2027-01-30",
+    "display": "01.30",
+    "dow": "SAT",
+    "city": "OSAKA",
+    "venue": "WHATAWON Floor Disco Ball",
+    "title": "RiSE ALL Pre. 『RiZOLVE』-リゾルブ- ROCK IDOL FESTIVAL",
+    "type": "EVENT",
+    "detail": "開場10:30 / 開演時間 11:00\n 【チケット料金】一般：3,500円",
+    "status": "ON SALE",
+    "country": "JAPAN",
+    "tickets": {
+      "general": [
+        {
+          "label": "LIVEPOCKET",
+          "url": "https://livepocket.jp/e/rizolve_2027_1"
+        }
+      ],
+      "fc": [],
+      "vip": []
+    },
+    "specialShow": false,
+    "flyer": "assets/flyers/2027-01-30-osaka-event.jpg",
+    "publishMode": "now"
+  },
+  {
     "date": "2027-02-06",
     "display": "02.06",
     "dow": "SAT",
