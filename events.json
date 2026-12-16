@@ -700,9 +700,9 @@
     "publishMode": "now"
   },
   {
-    "date": "2027-01-30",
-    "display": "01.30",
-    "dow": "SAT",
+    "date": "2027-01-31",
+    "display": "01.31",
+    "dow": "SUN",
     "city": "OSAKA",
     "venue": "WHATAWON Floor Disco Ball",
     "title": "RiSE ALL Pre. 『RiZOLVE』-リゾルブ- ROCK IDOL FESTIVAL",
@@ -721,6 +721,8 @@
       "vip": []
     },
     "specialShow": false,
+    "specialDisplay": "single",
+    "specialTitle": "RiSE ALL Pre. 『RiZOLVE』-リゾルブ- ROCK IDOL FESTIVAL",
     "flyer": "assets/flyers/2027-01-30-osaka-event.jpg",
     "publishMode": "now"
   },
