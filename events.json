@@ -781,6 +781,32 @@
     "publishMode": "now"
   },
   {
+    "date": "2027-02-20",
+    "display": "02.20",
+    "dow": "SAT",
+    "city": "YOKOHAMA",
+    "venue": "横浜BuzzFront",
+    "title": "MELT4 Presents Welcome to Meltpolis Pt.3 - FLY HIGH, BUTTERFLY -",
+    "type": "EVENT",
+    "detail": "OPEN 17:00 / START 17:30 終演予定 20:40\n【チケット】\nADV ¥4,400 DOOR ¥5,400\nU-25 ¥2,200 ※各種別途1D ¥600",
+    "status": "ON SALE",
+    "country": "JAPAN",
+    "tickets": {
+      "general": [
+        {
+          "label": "LIVE POCKET",
+          "url": "https://livepocket.jp/e/meltpolispt3"
+        }
+      ],
+      "fc": [],
+      "vip": []
+    },
+    "artists": "【出演】\nMELT4\nBroken By The Scream（BAND SET）\nBRIDEAR\nSAISEIGA",
+    "specialShow": false,
+    "flyer": "assets/flyers/2027-02-20-yokohama-melt4-presents-welcome-to-meltpolis-pt-3-fly.jpg",
+    "publishMode": "now"
+  },
+  {
     "date": "2027-04-27",
     "display": "04.27",
     "dow": "TUE",
