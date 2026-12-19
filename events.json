@@ -670,6 +670,26 @@
     "publishMode": "now"
   },
   {
+    "date": "2027-01-17",
+    "display": "01.17",
+    "dow": "SUN",
+    "city": "SAITAMA",
+    "venue": "SAITAMA",
+    "title": "Broken By The Scream 2027年 新年イベント(仮)",
+    "type": "EVENT",
+    "detail": "昼公演",
+    "status": "COMING SOON",
+    "country": "JAPAN",
+    "tickets": {
+      "general": [],
+      "fc": [],
+      "vip": []
+    },
+    "artists": "Broken By The Scream",
+    "specialShow": false,
+    "publishMode": "now"
+  },
+  {
     "date": "2027-01-24",
     "display": "01.24",
     "dow": "SUN",
