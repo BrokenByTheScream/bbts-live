@@ -577,17 +577,25 @@
     "dow": "THU",
     "city": "ONLINE",
     "venue": "ONLINE",
-    "title": "クリスマス配信(仮)",
+    "title": "ツイキャスプレミア配信「運営不在のクリスマスパーティ!!」",
     "type": "EVENT",
     "detail": "",
-    "status": "COMING SOON",
+    "status": "ON SALE",
     "country": "OTHER",
     "tickets": {
-      "general": [],
+      "general": [
+        {
+          "label": "ツイキャスプレミア配信",
+          "url": "https://premier.twitcasting.tv/bbts_koushiki/shopcart/470280"
+        }
+      ],
       "fc": [],
       "vip": []
     },
     "specialShow": false,
+    "specialDisplay": "single",
+    "specialTitle": "クリスマス配信(仮)",
+    "flyer": "assets/flyers/2026-12-24-online-event.jpg",
     "publishMode": "now"
   },
   {
