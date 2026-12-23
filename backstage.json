@@ -4,11 +4,5 @@
     "area": "OSAKA",
     "daypart": "DAY",
     "state": "tentative"
-  },
-  {
-    "date": "2027-02-21",
-    "area": "TOKYO",
-    "daypart": "TBD",
-    "state": "tentative"
   }
 ]
