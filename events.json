@@ -835,6 +835,31 @@
     "publishMode": "now"
   },
   {
+    "date": "2027-02-21",
+    "display": "02.21",
+    "dow": "SUN",
+    "city": "TOKYO",
+    "venue": "Shibuya CYCLONE",
+    "title": "愛探眼影主催“XL Needles#5”",
+    "type": "EVENT",
+    "detail": "OPEN 17:30 / START 18:00\n前売¥4,400- / 当日¥4,900-(1D代別)",
+    "status": "ON SALE",
+    "country": "JAPAN",
+    "tickets": {
+      "general": [
+        {
+          "label": "TIGET",
+          "url": "https://tiget.net/events/548812"
+        }
+      ],
+      "fc": [],
+      "vip": []
+    },
+    "specialShow": false,
+    "flyer": "assets/flyers/2027-02-21-tokyo-xl-needles-5.jpg",
+    "publishMode": "now"
+  },
+  {
     "date": "2027-04-27",
     "display": "04.27",
     "dow": "TUE",
