@@ -246,7 +246,12 @@
     },
     "flyer": "assets/flyers/fire-from-the-signals-2026.jpg",
     "missionGroup": "FIRE FROM THE SIGNALS",
-    "missionRole": "TOUR STAGE"
+    "missionRole": "TOUR STAGE",
+    "specialShow": false,
+    "specialDisplay": "tour",
+    "specialTitle": "FIRE FROM THE SIGNALS",
+    "specialSubtitle": "JAPAN TOUR 2026",
+    "specialGroup": "fire-from-the-signals-2026"
   },
   {
     "date": "2026-10-24",
@@ -423,7 +428,12 @@
     },
     "missionGroup": "FIRE FROM THE SIGNALS",
     "missionRole": "TOUR STAGE",
-    "flyer": "assets/flyers/fire-from-the-signals-2026.jpg"
+    "flyer": "assets/flyers/fire-from-the-signals-2026.jpg",
+    "specialShow": false,
+    "specialDisplay": "tour",
+    "specialTitle": "FIRE FROM THE SIGNALS",
+    "specialSubtitle": "JAPAN TOUR 2026",
+    "specialGroup": "fire-from-the-signals-2026"
   },
   {
     "date": "2026-11-28",
@@ -569,7 +579,12 @@
     },
     "missionGroup": "FIRE FROM THE SIGNALS",
     "missionRole": "FINAL STAGE",
-    "flyer": "assets/flyers/fire-from-the-signals-2026.jpg"
+    "flyer": "assets/flyers/fire-from-the-signals-2026.jpg",
+    "specialShow": false,
+    "specialDisplay": "tour",
+    "specialTitle": "FIRE FROM THE SIGNALS",
+    "specialSubtitle": "JAPAN TOUR 2026",
+    "specialGroup": "fire-from-the-signals-2026"
   },
   {
     "date": "2026-12-24",
@@ -683,18 +698,27 @@
     "dow": "SUN",
     "city": "SAITAMA",
     "venue": "SAITAMA",
-    "title": "Broken By The Scream 2027年 新年イベント(仮)",
-    "type": "EVENT",
-    "detail": "昼公演",
-    "status": "COMING SOON",
+    "title": "Broken By The Scream NEW YEAR'S SCREAM 2027",
+    "type": "ONE MAN",
+    "detail": "OPEN 10:30 / START 11:00",
+    "status": "ON SALE",
     "country": "JAPAN",
     "tickets": {
-      "general": [],
+      "general": [
+        {
+          "label": "予約チケット(チケット代会場払い)",
+          "url": "https://www.brokenbythescream.jp/answers/live_2027_01_HEARTS/new"
+        }
+      ],
       "fc": [],
       "vip": []
     },
     "artists": "Broken By The Scream",
-    "specialShow": false,
+    "specialShow": true,
+    "ticketNote": "※ライブ 45分(バンドセット)＆トーク30分(メンバーのみ※書初め)を予定しております。\n※また特典会はメンバーのみとなり、ゾンビチェキの販売はありません。",
+    "specialDisplay": "single",
+    "specialTitle": "Broken By The Scream 2027年 新年イベント(仮)",
+    "flyer": "assets/flyers/2027-01-17-saitama-broken-by-the-scream-2027.jpg",
     "publishMode": "now"
   },
   {
