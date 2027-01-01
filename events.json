@@ -885,6 +885,33 @@
     "publishMode": "now"
   },
   {
+    "date": "2027-02-26",
+    "display": "02.26",
+    "dow": "FRI",
+    "city": "TOKYO",
+    "venue": "Shibuya MilkyWay",
+    "title": "lonlium presents 『KNOCK KNOCK TOUR』-TOKYO-",
+    "type": "EVENT",
+    "detail": "OPEN 18:00 / START 18:20\nADV ¥2,500 / DOOR ¥3,500",
+    "status": "ON SALE",
+    "country": "JAPAN",
+    "tickets": {
+      "general": [
+        {
+          "label": "LIVE POCKET",
+          "url": "https://livepocket.jp/t/knock-tour2027"
+        }
+      ],
+      "fc": [],
+      "vip": []
+    },
+    "artists": "lonlium／TOKYOてふてふ／Broken By The Scream／YA'ABURNEE",
+    "ticketNote": "1/4(⽉) 21:00〜2/26（⾦）18:00",
+    "specialShow": false,
+    "flyer": "assets/flyers/2027-02-26-tokyo-lonlium-presents-knock-knock-tour-tokyo.jpg",
+    "publishMode": "now"
+  },
+  {
     "date": "2027-04-27",
     "display": "04.27",
     "dow": "TUE",
